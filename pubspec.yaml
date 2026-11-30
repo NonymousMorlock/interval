@@ -16,7 +16,7 @@ dependencies:
   equatable: ^3.0.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   flutter_localizations:
     sdk: flutter
   flutter_platform_alert: ^0.9.1
