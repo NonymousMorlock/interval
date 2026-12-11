@@ -7,7 +7,7 @@ environment:
   sdk: ^3.4.0
 
 dependencies:
-  bloc: ^9.2.2
+  bloc: ^9.2.3
   dartz: ^0.10.1
   device_preview: ^3.0.0
   duration_picker_dialog_box:
