@@ -626,18 +626,18 @@ packages:
     dependency: "direct main"
     description:
       name: rive
-      sha256: "0319f216b753f5d8f3f624413cd5b5a18f6ed8f0a677f80d97b53ecd3d2080c3"
+      sha256: "16524bb8d06a50d40998cfd3a3d6b57f0c4204cfbc138e1a73b4e3a8b713fef1"
       url: "https://pub.dev"
     source: hosted
-    version: "0.14.11"
+    version: "0.15.0"
   rive_native:
     dependency: transitive
     description:
       name: rive_native
-      sha256: f1ae8a9ec4dab6b803fed006745e55c7de6cd568bd30750d4a6770479b9f8294
+      sha256: "5ac15d89240cbc2fa654f4b4b83d8b1a039f8ee81178f1f424ad15681e7f9481"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.11"
+    version: "0.2.0"
   shared_preferences:
     dependency: "direct main"
     description:
